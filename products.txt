@@ -1,0 +1,4 @@
+E-101;Gaming Laptop;Electronics;1200.0;5;Global Tech Inc.
+E-102;Smartphone;Electronics;800.0;12;Global Tech Inc.
+F-201;Organic Milk;Food & Beverage;3.5;50;Organic Farms Co.
+A-301;Cotton T-Shirt;Apparel;25.0;30;Fashion World Ltd.
