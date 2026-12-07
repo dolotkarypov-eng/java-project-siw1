@@ -21,4 +21,5 @@ A console-based Java application developed as an Independent Study Work (SIW 1) 
 - Practiced core OOP relationships, interfaces, and collection types in a single console application.
 - Keeping the cart, FIFO order queue, and warehouse stock synchronized across actions required careful testing and step-by-step debugging.
 ```[span_0](start_span)[span_0](end_span)
- 
+
+---
